@@ -1,0 +1,61 @@
+product_id,name,category,unit_cost
+P001,Notebook Basic,OFFICE,19.90
+P002,  Notebook Plus,Office,2.70
+P003,Notebook Pro  ,Office,9.70
+P004,desk lamp basic,Office,8.25
+P005,desk lamp plus,Office,22.62
+P006,Desk Lamp Pro,Office,20.95
+P007,Stapler Basic, OFFICE ,26.98
+P008,Stapler Plus,Office,4.43
+P009,Stapler Pro,Office,13.81
+P010,Organizer Basic,Office,2.83
+P011,Organizer Plus,Office,8.12
+P012,Organizer Pro,Office,16.15
+P013,Whiteboard Basic,Office,2.74
+P014,Whiteboard Plus,Office,7.57
+P015,Whiteboard Pro,Office,20.20
+P016,Keyboard Basic,Electronics,36.34
+P017,Keyboard Plus,electronics,19.46
+P018,Keyboard Pro,Electronics,38.64
+P019,Mouse Basic,Electronics,50.09
+P020,Mouse Plus,Electronics,8.34
+P021,Mouse Pro,Electronics,49.90
+P022,Webcam Basic,Electronics,44.30
+P023,Webcam Plus,Electronics,25.69
+P024,WEBCAM PRO,Electronics,16.08
+P025,  Headset Basic,Electronics,57.78
+P026,Headset Plus,Electronics,25.50
+P027,Headset Pro,Electronics,12.82
+P028,USB Hub Basic,Electronics,13.03
+P029,USB Hub Plus,Electronics,52.07
+P030,USB Hub Pro,ELECTRONICS,39.39
+P031,Chair Basic,furniture,125.89
+P032,Chair Plus,Furniture,116.22
+P033,Chair Pro,Furniture,92.03
+P034,Desk Basic,Furniture,146.64
+P035,Desk Plus,Furniture,72.32
+P036,Desk Pro,Furniture  ,94.01
+P037,Shelf Basic,Furniture,128.68
+P038,Shelf Plus,Furniture,102.31
+P039, SHELF PRO ,Furniture,132.71
+P040,Cabinet Basic,  Furniture,97.17
+P041,Cabinet Plus,Furniture,113.07
+P042,Cabinet Pro,Furniture,30.73
+P043, FOOTREST BASIC ,Furniture,53.49
+P044,Footrest Plus,Furniture,61.17
+P045,Footrest Pro,Furniture,34.97
+P046,Mug Basic,Kitchen,8.12
+P047,Mug Plus,Kitchen,5.22
+P048,Mug Pro, KITCHEN ,9.12
+P049,Kettle Basic,Kitchen,16.99
+P050,Kettle Plus  ,Kitchen,11.03
+P051,Kettle Pro,Kitchen,11.14
+P052,Bottle Basic,Kitchen,7.61
+P053,Bottle Plus,Kitchen,8.87
+P054,Bottle Pro,Kitchen,23.61
+P055,Lunch Box Basic,Kitchen,17.26
+P056,Lunch Box Plus,Kitchen,16.40
+P057,Lunch Box Pro, KITCHEN ,6.77
+P058,Coffee Press Basic,Kitchen,19.04
+P059,Coffee Press Plus,Kitchen,6.59
+P060,Coffee Press Pro,Kitchen,11.35
