@@ -1,0 +1,524 @@
+order_id,order_date,customer_id,product_id,quantity,unit_price,discount,channel,reason
+O00004,2025-01-01,C0498,P021,-1,102.84,0,Online,negative or zero quantity
+O00029,06-Jan-2025,C0293,P054,1,,0,Store,bad or missing price
+O00048,09/01/2025,C0317,P038,2,,0,Online,bad or missing price
+O00049,2025-01-09,C0006,P932,1,52.55,0,Online,unknown product
+O00064,2025-01-12,,P050,1,18.01,0,Store,missing customer
+O00071,14/01/2025,,P004,2,15.08,0,Online,missing customer
+O00077,2025-01-15,C0236,P048,,15.30,0,Store,missing quantity
+O00098,2025-01-20,C0396,P049,,27.30,0.10,Online,missing quantity
+O00101,2025-01-21,C0448,P059,-3,10.18,0.10,Online,negative or zero quantity
+O00101,2025-01-21,C0448,P001,1,,0,Online,bad or missing price
+O00105,2025-01-22,C0427,P008,-2,7.17,0,Store,negative or zero quantity
+O00105,2025-01-22,C0427,P047,1,,0,Store,bad or missing price
+O00107,22/01/2025,C0366,P035,-2,105.76,0,Store,negative or zero quantity
+O00139,29/01/2025,C0386,P043,,76.37,0,Store,missing quantity
+O00165,2025-02-03,C0266,P004,2,,0.05, ONLINE ,bad or missing price
+O00211,10/02/2025,C0268,P922,1,"117,09",0,Store,unknown product
+O00213,2025-02-10,C0008,P043,,76.37,0.15,Online,missing quantity
+O00232,2025-02-14,C0192,P026,1,,0,Online,bad or missing price
+O00234,2025-02-14,,P046,1,"16,01 €",0,Online,missing customer
+O00294,26-Feb-2025,C0399,P955,3,73.99,0,Online,unknown product
+O00295,26-Feb-2025,C0142,P057,2,12.57,0,Phone,duplicate row
+O00323,2025-03-02,,P018,1,73.07,0,Store,missing customer
+O00326,2025-03-03,C0457,P059,,10.18,0,Store,missing quantity
+O00327,03-Mar-2025,C0477,P018,-3,€73.07,0,Phone,negative or zero quantity
+O00329,2025-03-03,,P018,1,73.07,0,Store,missing customer
+O00348,2025-03-07,C0453,P008,1,,0.10,Store,bad or missing price
+O00368,2025-03-11,C0040,P952,1,"51,03 €",0.05,Store,unknown product
+O00227,2025-02-13,C0282,P006,1,33.45,0,Store,duplicate row
+O00391,2025-03-15,C0200,P039,-2,173.25,0,Store,negative or zero quantity
+O00426,2025-03-20,C0024,P985,1,96.44,0,Phone,unknown product
+O00440,22/03/2025,C0205,P011,2,,0.15,Online,bad or missing price
+O00444,2025-03-23,C0217,P903,2,31.48,0,Online,unknown product
+O00447,2025-03-23,C0052,P045,-1,46.43,0.05,Online,negative or zero quantity
+O00447,23/03/2025,C0052,P996,2,248.27,0.05,Online,unknown product
+O00460,26/03/2025,C0151,P019,,75.23,0,Online,missing quantity
+O00497,01/04/2025,,P019,2,75.23,0,Online,missing customer
+O00512,2025-04-02,C0137,P004,-5,,0,Online,negative or zero quantity
+O00541,2025-04-08,C0446,P011,-3,16.90,0.10,Online,negative or zero quantity
+O00371,2025-03-11,C0306,P041,2,204.62,0.05,Online,duplicate row
+O00557,2025-04-11,C0286,P905,1,39.10,0,Store,unknown product
+O00571,2025-04-13,C0324,P018,,73.07,,Store,missing quantity
+O00586,2025-04-15,C0480,P060,,21.52,0,Online,missing quantity
+O00597,17/04/2025,C0404,P058,1,,0,Online,bad or missing price
+O00636,2025-04-26,C0233,P043,-1,76.37,0,Online,negative or zero quantity
+O00642,2025-04-27,,P047,1,7.80,0.05,Online,missing customer
+O00675,30/04/2025,C0019,P949,-1,75.23,0.10,Store  ,unknown product
+O00682,2025-05-01,C0077,P008,-2,7.17,0,Online,negative or zero quantity
+O00702,03/05/2025,C0107,P054,1,,0,Store,bad or missing price
+O00704,04/05/2025,C0039,P031,,166.63,0,Online,missing quantity
+O00719,2025-05-05,C0200,P028,1,,0.10,Online,bad or missing price
+O00753,11/05/2025,C0078,P004,-2,15.08,0,Online,negative or zero quantity
+O00785,2025-05-17,C0161,P047,,7.80,0.15,Online,missing quantity
+O00795,2025-05-18,C0049,P039,1,,0,Online,bad or missing price
+O00812,22-May-2025,C0474,P995,1,16.06,0,Online,unknown product
+O00824,25/05/2025,C0286,P004,-2,15.08,0,Online,negative or zero quantity
+O00829,25/05/2025,C0452,P052,-2,"15,21",0,Online,negative or zero quantity
+O00845,2025-05-28,C0436,P034,-5,225.93,0,Online,negative or zero quantity
+O00851,2025-05-29,C0137,P006,-3,"33,45 €",0.10,Online,negative or zero quantity
+O00881,2025-06-03,C0376,P920,1,15.21,0.05,Online,unknown product
+O00923,2025-06-09,C0176,P028,-2,26.54,0.10, ONLINE ,negative or zero quantity
+O00934,2025-06-10,C0118,P920,1,10.18,0,Store,unknown product
+O00934,2025-06-10,C0118,P008,-10,"EUR 7,17",0,Store,negative or zero quantity
+O00934,2025-06-10,C0118,P007,,38.04,0,Store  ,missing quantity
+O00966,16/06/2025,C0122,P021,1,102.84,0.05,Online,duplicate row
+O00786,2025-05-17,C0028,P038,1,164.29,0.15,ONLINE,duplicate row
+O00975,17/06/2025,C0479,P005,-2,40.84,0,Online,negative or zero quantity
+O00988,2025-06-20,C0385,P048,-5,15.30,0.10,Online,negative or zero quantity
+O01053,03/07/2025,C0477,P958,3,29.21,0,Online,unknown product
+O01059,04/07/2025,,P056,10,"23,64 €",0,online,missing customer
+O01080,08/07/2025,C0053,P009,5,26.22,0,Store,duplicate row
+O00938,2025-06-11,C0045,P043,1,76.37,0,Online,duplicate row
+O01142,23/07/2025,C0412,P060,2,21.52,,Online,duplicate row
+O01165,2025-07-28,C0252,P004,3,15.08,0,Store,duplicate row
+O01167,29-Jul-2025,C0477,P023,-1,51.03,0,Online,negative or zero quantity
+O01194,2025-08-02,C0189,P002,-2,5.48,0.10,Online,negative or zero quantity
+O01238,2025-08-11,C0168,P918,3,"225,93 €",0,Online,unknown product
+O01283,20/08/2025,C0294,P046,1,16.01,0.05,Online,duplicate row
+O01284,2025-08-20,C0022,P003,-2,17.47,0,Online,negative or zero quantity
+O01298,2025-08-22,C0089,P035,-1,105.76,0,ONLINE,negative or zero quantity
+O01326,2025-08-28,C0332,P021,-1,"EUR 102,84",0,Online,negative or zero quantity
+O01345,2025-09-01,C0174,P055,1,23.26,0.10,Store,duplicate row
+O01360,03/09/2025,C0286,P034,-1,225.93,0.15,Store,negative or zero quantity
+O01363,2025-09-03,C0268,P976,2,"17,47 €",0,Online,unknown product
+O01382,2025-09-07,,P059,2,10.18,0,Online,missing customer
+O01386,2025-09-08,C0084,P958,5,12.57,0,Phone,unknown product
+O01433,15/09/2025,C0093,P042,5,51.03,0.05,Online,duplicate row
+O01441,2025-09-16,C0118,P017,2,29.02,0.05,Online,duplicate row
+O01460,2025-09-19,,P040,2,202.39,0.10,Online,missing customer
+O01472,2025-09-21,C0123,P016,,66.14,0.10,Online,missing quantity
+O01482,23/09/2025,C0464,P999,1,203.07,0,Online,unknown product
+O01484,2025-09-24,C0359,P029  ,,96.44,0,Online,missing quantity
+O01501,2025-09-26,C0073,P955,10,5.48,0,Phone,unknown product
+O01508,27/09/2025,,P026,1,"EUR 52,55",0.05,Online  ,missing customer
+O01153,25/07/2025,C0303,P028,2,26.54,0,Store,duplicate row
+O00488,31-Mar-2025,C0166,P051,1,21.72,0,Store,duplicate row
+O01538,02/10/2025,C0300,P016,1,66.14,0,Online,duplicate row
+O01561,05/10/2025,C0080,  P038,,164.29,0,Online,missing quantity
+O01562,2025-10-06,C0202,P017,-5,29.02,0.05,Store,negative or zero quantity
+O01565,2025-10-06,C0500,P056,1,,0,Store,bad or missing price
+O01572,07/10/2025,C0277,P019,1,,0,Store,bad or missing price
+O01582,08/10/2025,C0359,P016,-1,66.14,0.05,Online,negative or zero quantity
+O01598,2025-10-10,,P035,2,105.76,0,Phone,missing customer
+O01599,11/10/2025,C0139,P016,-2,66.14,0.10,Online,negative or zero quantity
+O01612,13/10/2025,C0260,P021,,102.84,0.05,Online,missing quantity
+O01624,2025-10-15,C0008,P980,2,39.10,0.10, ONLINE ,unknown product
+O01626,15/10/2025,C0150,P037,1,,0,Online,bad or missing price
+O01628,15-Oct-2025,C0242,P052,1,,0.05,Online,bad or missing price
+O04973,2026-12-29,C0158,P953,1,53.07,0.10,Online,unknown product
+O01637,2025-10-16,C0445,P060,-1,21.52,0,Online,negative or zero quantity
+O01640,2025-10-17,C0431,P933,1,38.04,0,Online,unknown product
+O01479,23/09/2025,C0379,P033,3,188.34,0,Store,duplicate row
+O01649,2025-10-18,C0101,P012,,31.48,0,Online,missing quantity
+O01649,18/10/2025,C0101,P934,1,102.84,0.05,Online,unknown product
+O01660,2025-10-21,C0092,P952,2,164.29,0,Online,unknown product
+O01670,2025-10-23,C0382,P958,1,21.72,0,Online,unknown product
+O01710,2025-10-31,C0399,P011,-1,"EUR 16,90",0,Online,negative or zero quantity
+O00796,18/05/2025,C0350,P034,1,"225,93 €",0,Online,duplicate row
+O01729,2025-11-02,C0277,P003,-2,17.47,0, ONLINE ,negative or zero quantity
+O01732,2025-11-02,C0011,P016,1,,0.05,Online,bad or missing price
+O01737,2025-11-03,C0373,P001,5,39.10,0.10,Online,duplicate row
+O01749,04/11/2025,C0468,P933,1,"11,65 €",0,Online,unknown product
+O01758,2025-11-05,C0091,P920,1,"EUR 204,62",0.05,Store,unknown product
+O01761,05/11/2025,,P027,1,27.91,0,Phone,missing customer
+O01770,2025-11-07,,P036,1,181.67,0,Online,missing customer
+O01779,2025-11-08,C0414,P060,1,"EUR 21,52",0,Online,duplicate row
+O01786,09/11/2025,C0428,P044,3,114.38,0,Online,duplicate row
+O01803,2025-11-11,C0465,P038,,164.29,0,Online,missing quantity
+O01816,2025-11-12,C0121,P002,-2,5.48,0.10,Online,negative or zero quantity
+O01818,2025-11-12,C0220,P021,-2,102.84,0,Phone,negative or zero quantity
+O01824,2025-11-13,C0400,P963,1,105.76,0,Online,unknown product
+O01841,2025-11-15,C0081,P014,-1,13.93,0.15,Online,negative or zero quantity
+O01849,2025-11-16,C0397,P963,5,203.07,0,Store,unknown product
+O01880,2025-11-19,C0150,P053,3,€16.06,0,Online,duplicate row
+O01887,21/11/2025,,P041,1,204.62,0.10,Online,missing customer
+O01898,2025-11-22,C0094,P031,2,166.63,0.05,Online,duplicate row
+O01945,27/11/2025,C0197,P009,,26.22,0,Online,missing quantity
+O01950,2025-11-27,,P019,3,75.23,0,Store,missing customer
+O01985,02/12/2025,C0301,P011,-1,16.90,0.05,Online,negative or zero quantity
+O01990,2025-12-03,C0147,P045,,46.43,0,Store,missing quantity
+O01992,2025-12-03,C0064,P045,-10,"EUR 46,43",0,Online,negative or zero quantity
+O02018,06/12/2025,C0481,P987,1,46.43,0,Online,unknown product
+O02027,08/12/2025,C0040,P003,,17.47,0.05,Online  ,missing quantity
+O02045,2025-12-11,,P056,1,"23,64 €",0,Online,missing customer
+O02050,2025-12-12,C0036,P001,3,39.10,0,Online,duplicate row
+O02056,12-Dec-2025,,P055,1,23.26,0.10,Online,missing customer
+O02059,2025-12-13,,P043,5,76.37,0.05,Online,missing customer
+O01056,2025-07-03,C0354,P020,1,"EUR 11,65",0.10,Online,duplicate row
+O02095,2025-12-15,C0321,P028,1,26.54,0,Store,duplicate row
+O02101,16/12/2025,,P009,2,26.22,0.05,Online,missing customer
+O02107,17-Dec-2025,C0107,P027,1,,0,Store,bad or missing price
+O02140,2025-12-24,C0048,  P025,-10,,0,Online,negative or zero quantity
+O02162,2025-12-27,C0140,P049,-1,27.30,0,  Store,negative or zero quantity
+O02170,2025-12-28,C0150,P017,1,29.02,0,Online,duplicate row
+O02192,31/12/2025,C0369,P051,2,,0,Online,bad or missing price
+O02196,2025-12-31,C0178,P021,1,102.84,0,  Store,duplicate row
+O02196,31/12/2025,C0178,P013,3,5.95,0,Store,duplicate row
+O02217,2026-01-02,C0114,P022,,"EUR 75,13",0,Store,missing quantity
+O02232,2026-01-04,C0497,P004,1,15.68,0,ONLINE,duplicate row
+O02249,2026-01-07,C0420,P009,1,27.27,0,Store,duplicate row
+O02263,2026-01-09,C0190,P046,3,16.65,0,Phone,duplicate row
+O02288,2026-01-11,C0340,P049,3,"EUR 28,39",0.05,Online,duplicate row
+O02296,2026-01-12,C0023,p010,1,5.81,0,Online,duplicate row
+O02297,2026-01-13,C0134,P955,1,76.95,0,Store,unknown product
+O02307,14-Jan-2026,C0438,P015,-2,33.96,0,Store,negative or zero quantity
+O02310,2026-01-15,C0400,P958,1,30.18,0,Online,unknown product
+O02312,15/01/2026,C0255,P911,2,195.87,,Phone,unknown product
+O02314,2026-01-15,C0388,P979,2,27.60,0,  Store,unknown product
+O02320,16/01/2026,C0414,P021,1,,0,Online,bad or missing price
+O02324,2026-01-18,C0489,P907,3,24.59,0,Store,unknown product
+O02329,18-Jan-2026,C0253,P002,-2,5.70,0,Online,negative or zero quantity
+O02334,2026-01-19,C0157,P024,-5,30.38,0,Online,negative or zero quantity
+O02123,2025-12-20,C0129,P027,2,27.91,0.10,Online,duplicate row
+O01834,2025-11-15,C0253,P037,10,203.07,0,Online,duplicate row
+O00823,25-May-2025,C0322,P029,5,96.44,0,Online,duplicate row
+O02366,23-Jan-2026,C0150,P999,5,212.81,0,Online,unknown product
+O02374,24-Jan-2026,C0374,P017,10,,0,Online,bad or missing price
+O02382,2026-01-25,,P025,2,121.77,0,Online,missing customer
+O02411,29-Jan-2026,C0332,P026,-10,54.65,0,Online,negative or zero quantity
+O02411,29/01/2026,C0332,P034,-1,234.97,0.05,Online,negative or zero quantity
+O00242,17-Feb-2025,C0086,P008,1,7.17,0,Online,duplicate row
+O02422,2026-01-31,C0423,P017,1,,0,Online,bad or missing price
+O00012,2025-01-03,C0180,P016,2,66.14,0,Online,duplicate row
+O02437,02-Feb-2026,C0400,P021,1,106.95,0,Online,duplicate row
+O02448,2026-02-03,,P007,3,39.56,0,Online,missing customer
+O02460,2026-02-04,C0242,P011,,17.58,0,Store,missing quantity
+O02461,04/02/2026,C0067,P984,1,109.99,0.15,Online,unknown product
+O02486,08/02/2026,C0274,P004,1,15.68,0,Online,duplicate row
+O02490,2026-02-09,C0183,P993,1,118.95,0.10,Phone,unknown product
+O02508,2026-02-10,C0380,P007,,"39,56",0,Phone,missing quantity
+O00505,2025-04-02,C0416,P025,2,117.09,0,Online,duplicate row
+O02524,2026-02-12,C0133,P915,1,121.77,0.05,Online,unknown product
+O02530,13/02/2026,C0316,P022,-1,"75,13 €",0.15,Online,negative or zero quantity
+O02531,2026-02-13,,P047,1,"8,11",0.05,Store,missing customer
+O02541,2026-02-14,C0076,P912,1,6.19,0,Online,unknown product
+O02545,2026-02-15,C0183,P914,3,53.07,0,Store,unknown product
+O02550,2026-02-16,C0382,P011,2,17.58,0,Online,duplicate row
+O00256,2025-02-19,C0171,P005,2,40.84,0.10,Store,duplicate row
+O02570,2026-02-19,C0208,P056,2,,0,Phone,bad or missing price
+O02577,2026-02-20,C0495,P050,10,18.73,0,Online,duplicate row
+O02580,20/02/2026,C0380,P029,-2,100.30,0.15,Store,negative or zero quantity
+O02582,2026-02-20,C0415,P952,2,78.24,0.05,Store,unknown product
+O02582,2026-02-20,C0415,P008,2,7.46,0.15,Store,duplicate row
+O02585,21-Feb-2026,C0016,P007,1,39.56,0,Store,duplicate row
+O02617,2026-02-26,C0378,P013,-2,6.19,0,Store,negative or zero quantity
+O02634,2026-02-28,C0216,P022,10,75.13,0.15,Store,duplicate row
+O00567,2025-04-12,C0313,P047,3,"EUR 7,80",0,Online,duplicate row
+O02674,2026-03-06,C0426,P055,1,24.19,0.05,Phone,duplicate row
+O02683,2026-03-07,C0016,P039,1,,0,Store,bad or missing price
+O02688,2026-03-07,C0364,P945,,16.70,0.10,Online,unknown product
+O02696,08-Mar-2026,C0253,P028,-1,27.60,0,Online,negative or zero quantity
+O02722,12/03/2026,C0310,p039,1,"180,18",0,Online,duplicate row
+O02306,2026-01-14,C0416,P038,1,170.87,0.10,Online,duplicate row
+O02739,2026-03-14,C0147,P989,1,76.95,0.05,Online,unknown product
+O02745,15/03/2026,,P013,1,6.19,0,Online,missing customer
+O02752,2026-03-16,C0440,P007,-1,39.56,0.15,Phone,negative or zero quantity
+O02343,2026-01-21,C0389,P003,2,18.17,0,Store,duplicate row
+O02786,2026-03-20,C0244,P048,,15.91,0.10,Store,missing quantity
+O02788,2026-03-20,C0420,P004,-1,15.68,0,Online,negative or zero quantity
+O01637,2025-10-16,C0445,P016,10,66.14,0,Online,duplicate row
+O02815,2026-03-24,C0043,P046,10,16.65,0.05,Online,duplicate row
+O02820,2026-03-25,C0107,P995,1,29.03,0,Store,unknown product
+O02821,26-Mar-2026,,P048,2,15.91,0,Online,missing customer
+O00797,2025-05-18,C0157,P024,2,29.21,0,Online,duplicate row
+O02838,2026-03-27,C0304,P005,3,42.47,0,Online,duplicate row
+O02848,29/03/2026,C0375,P031,-2,173.30,0,Store,negative or zero quantity
+O02851,29/03/2026,,P024,1,30.38,0,Store,missing customer
+O02854,29/03/2026,C0401,P051,-5,22.59,0,Phone,negative or zero quantity
+O01844,2025-11-16,C0284,P051,1,€21.72,,Store,duplicate row
+O02863,2026-04-01,C0162,P001,2,,0,Store,bad or missing price
+O02873,2026-04-02,C0087,P042,,53.07,0,store,missing quantity
+O01567,2025-10-06,C0356,P057,1,€12.57,0,Online,duplicate row
+O02932,2026-04-10,C0258,P038,-2,"170,87 €",0.10,Online,negative or zero quantity
+O02935,11/04/2026,C0309,P022,10,75.13,0.15,Online,duplicate row
+O02939,12/04/2026,C0416,P040,1,,0,Online,bad or missing price
+O00764,2025-05-13,C0186,P045,1,46.43,0.05,Online,duplicate row
+O02955,2026-04-14,,P046,1,"16,65",0,Store,missing customer
+O01329,2025-08-29,C0442,P032,1,248.27,0.05,Online,duplicate row
+O02974,2026-04-16,C0318,P980,5,170.87,0,ONLINE,unknown product
+O01134,2025-07-21,C0267,P041,2,204.62,0,Online,duplicate row
+O02985,2026-04-18,C0293,P046,-1,16.65,,Online,negative or zero quantity
+O02985,2026-04-18,C0293,P002,,5.70,0,Online,missing quantity
+O02994,2026-04-19,C0288,P029,-1,100.30,0.10,Store,negative or zero quantity
+O03008,2026-04-21,,P024,2,30.38,0,Store,missing customer
+O03011,2026-04-21,C0326,P909,1,18.17,0.10,Online,unknown product
+O03021,2026-04-23,C0260,P015,-5,33.96,0,Store,negative or zero quantity
+O03023,2026-04-24,C0119,P027,-1,29.03,0,Phone,negative or zero quantity
+O03025,2026-04-24,C0337,P038,-1,"EUR 170,87",0,Store,negative or zero quantity
+O00664,29/04/2025,C0042,P002,1,5.48,0,Online,duplicate row
+O00091,2025-01-18,C0414,P040,1,202.39,0,Online,duplicate row
+O03039,2026-04-26,,P050,2,18.73,0,Store,missing customer
+O03041,26-Apr-2026,C0455,P990,3,"14,49 €",0.05,Store,unknown product
+O03058,2026-04-29,C0258,P031,1,"173,30",0,Online  ,duplicate row
+O02271,2026-01-10,C0473,P025,1,121.77,,Online,duplicate row
+O03066,01-May-2026,C0205,P030,1,76.95,0,Online,duplicate row
+O03075,2026-05-01,,P988,2,180.18,0,Online,unknown product
+O03076,01/05/2026,C0068,P052,-1,15.82,0.10,Online,negative or zero quantity
+O03079,2026-05-02,C0042,P925,5,75.13,0,Store,unknown product
+O03107,2026-05-05,C0258,P037,3,211.19,,Store,duplicate row
+O03115,2026-05-06,C0188,P045,-1,48.28,0.15,Online,negative or zero quantity
+O03120,07/05/2026,C0087,P991,5,33.80,0,Online,unknown product
+O03127,2026-05-09,C0353,P017,-3,30.18,0.05,Store,negative or zero quantity
+O03128,2026-05-09,C0053,P957,-1,"33,80 €",0,Online,unknown product
+O03131,2026-05-09,C0250,P006,2,€34.79,0,Online,duplicate row
+O03135,10/05/2026,C0266,P044,3,118.95,0,Online,duplicate row
+O03141,2026-05-11,C0267,P020,5,,0,Online,bad or missing price
+O03148,2026-05-12,C0249,P059,,10.59,0,Online,missing quantity
+O03159,13/05/2026,,P054,1,33.80,0.05,Online,missing customer
+O03171,2026-05-15,C0004,P025,1,,0.15,Online,bad or missing price
+O03173,15/05/2026,C0368,P036,1,188.93,0.15,Online,duplicate row
+O03179,2026-05-16,C0046,P036,-1,€188.93,0,Online,negative or zero quantity
+O03181,2026-05-16,C0294,P040,-1,210.49,0,Phone,negative or zero quantity
+O03188,2026-05-18,C0384,P011,3,17.58,0,Online,duplicate row
+O03189,2026-05-18,C0197,P943,2,16.70,0.05,Store,unknown product
+O03196,18/05/2026,C0347,P012,-3,32.73,0,Online,negative or zero quantity
+O03201,2026-05-19,C0218,P920,2,54.65,0,Store,unknown product
+O03203,19/05/2026,C0123,P056,-2,24.59,0,Online,negative or zero quantity
+O03206,2026-05-20,C0450,P053,-1,16.70,0.10,Online,negative or zero quantity
+O03210,20/05/2026,C0370,P052,,"15,82 €",0,Store,missing quantity
+O00530,2025-04-06,C0293,P027,1,27.91,0,Online,duplicate row
+O03216,2026-05-21,C0418,P041,5,212.81,0,Online,duplicate row
+O03231,2026-05-23,C0284,P051,3,,0.05,Store,bad or missing price
+O01333,2025-08-29,C0067,P052,3,15.21,0,Online,duplicate row
+O03233,2026-05-23,C0294,P002,-1,5.70,0,Phone,negative or zero quantity
+O03241,24/05/2026,C0359,P060,,22.38,0,Online,missing quantity
+O03241,24/05/2026,C0359,P034,1,,0.15,Online,bad or missing price
+O03242,2026-05-24,C0466,P019,-2,78.24,0,Phone,negative or zero quantity
+O00831,25/05/2025,C0376,P021,5,102.84,0.05,Online,duplicate row
+O03277,2026-05-29,C0381,P018,1,"EUR 75,99",0.05,Store,duplicate row
+O03280,2026-05-30,C0160,P020,-3,"EUR 12,12",0,online,negative or zero quantity
+O03285,30/05/2026,C0396,P009,,27.27,0,Store,missing quantity
+O03290,2026-05-31,C0173,P041,-2,212.81,0,Online,negative or zero quantity
+O03312,03/06/2026,C0092,P025,1,,0,Online,bad or missing price
+O03317,2026-06-03,C0279,P922,1,"180,18",0,Online,unknown product
+O03334,2026-06-05,C0271,P052,-1,15.82,0.05,Online,negative or zero quantity
+O02671,2026-03-05,C0288,P023,1,53.07,0,Online,duplicate row
+O02370,2026-01-23,C0466,P033,1,195.87,0,Online,duplicate row
+O03350,08/06/2026,,P015,5,33.96,0.05,Phone,missing customer
+O00536,07-Apr-2025,C0295,P016,3,€66.14,0.15,Online,duplicate row
+O03351,2026-06-08,C0291,P055,2,24.19,,Store,duplicate row
+O03352,08/06/2026,,P047,1,8.11,,Phone,missing customer
+O03353,08-Jun-2026,C0038,P020,1,12.12,0.10,Phone,duplicate row
+O03382,2026-06-13,C0155,P034,1,"234,97",0,Store,duplicate row
+O01279,2025-08-20,C0077,P034,3,225.93,0,Online,duplicate row
+O03384,13/06/2026,C0198,P963,1,39.56,0,Online,unknown product
+O02446,03/02/2026,C0105,P056,2,24.59,0.10,Online,duplicate row
+O03390,2026-06-15,C0471,P943,2,212.81,0,Store,unknown product
+O03395,15-Jun-2026,C0409,P018,-1,75.99,0.05,  Online,negative or zero quantity
+O03398,2026-06-15,C0236,P031,1,,0,Online,bad or missing price
+O03405,2026-06-16,C0384, P013 ,,6.19,0,Online,missing quantity
+O03415,2026-06-17,C0258,P053,2,16.70,0,Online,duplicate row
+O03415,2026-06-17,C0258,P047,3,8.11,0,  Online,duplicate row
+O03419,17/06/2026,C0266,P028,2,,0,Online,bad or missing price
+O01647,18/10/2025,C0094,P031,2,€166.63,0.10,Online,duplicate row
+O03448,21-Jun-2026,C0258,P015,-1,"33,96",0.05,Online,negative or zero quantity
+O03450,21/06/2026,C0290,P043,,79.42,0.05,Phone,missing quantity
+O03451,22/06/2026,C0492,P052,2,15.82,0.05,Online,duplicate row
+O03451,22/06/2026,C0492,P918,1,210.49,0,Online,unknown product
+O01638,2025-10-17,C0329,P023,2,51.03,0.05,Online,duplicate row
+O03454,2026-06-22,C0404,P039,-5,180.18,0,Online,negative or zero quantity
+O03457,2026-06-23,,P010,1,5.81,0.05,Online,missing customer
+O03467,2026-06-24,C0015,P947,1,24.59,0,Phone,unknown product
+O03476,2026-06-25,C0417,P017,-1,30.18,0,Online,negative or zero quantity
+O03494,2026-06-27,C0176,P960,10,37.75,0,Online,unknown product
+O03501,2026-06-28,C0166,P957,2,68.79,0.05,Online,unknown product
+O03504,2026-06-28,C0145,P011,1,"17,58",0,Phone,duplicate row
+O04454,07/11/2026,C0227,P004,-1,15.68,0.10,Online,negative or zero quantity
+O03543,2026-07-02,C0441,P023,-1,53.07,0,Online,negative or zero quantity
+O03545,2026-07-03,C0254,P032,-1,258.20,0,Online,negative or zero quantity
+O00884,2025-06-03,C0301,P004,1,15.08,0.05,Online,duplicate row
+O01791,2025-11-09,C0494,P026  ,2,"EUR 52,55",0,Online,duplicate row
+O03602,2026-07-10,C0063,P024,1,,0.10,Online,bad or missing price
+O03608,2026-07-10,C0009,P012,1,32.73,0,Online,duplicate row
+O03619,13/07/2026,C0216,P042,-5,53.07,0,Online,negative or zero quantity
+O03626,2026-07-15,,P023,3,53.07,0,Online,missing customer
+O03628,2026-07-15,C0385,P948,3,75.13,0,Store,unknown product
+O03628,15-Jul-2026,,P054,1,33.80,0,Store,missing customer
+O00230,14/02/2025,C0276,P025,2,"117,09",0,Online,duplicate row
+O03640,16/07/2026,C0345,P039,2,180.18,0,Online,duplicate row
+O03645,2026-07-17,C0084,P039,1,180.18,0.05,Online,duplicate row
+O03656,19/07/2026,C0079,P987,1,12.12,0.10,Store,unknown product
+O02002,04/12/2025,C0434,P028,1,26.54,0,Store,duplicate row
+O03657,19/07/2026,C0409,P036,-1,188.93,0.10,Online,negative or zero quantity
+O03662,19/07/2026,C0206,P039,3,180.18,0,Store,duplicate row
+O00054,10/01/2025,C0134,P009,1,26.22,0.15,Online,duplicate row
+O03687,23-Jul-2026,,P033,5,195.87,0,Store,missing customer
+O03689,2026-07-23,C0217,P932,2,17.58,0,Online,unknown product
+O03695,2026-07-24,C0069,P040,1,210.49,0,Online,duplicate row
+O01039,30/06/2025,C0262,P018,1,73.07,0.05,Online,duplicate row
+O02851,29/03/2026,,P024,1,30.38,0,Store,duplicate row
+O03731,28-Jul-2026,C0450,P032,-1,"EUR 258,20",0,Store,negative or zero quantity
+O03739,30/07/2026,C0453,P048,-1,15.91,,Online,negative or zero quantity
+O00405,2025-03-18,C0207,P028,1,26.54,0.05,Phone,duplicate row
+O03749,2026-08-01,C0301,P032,-2,258.20,0,Phone,negative or zero quantity
+O03755,2026-08-02,C0356,P051,1,22.59,0,Phone,duplicate row
+O03775,2026-08-05,C0146,P002,-1,€5.70,0,Online,negative or zero quantity
+O03273,29/05/2026,C0122,P038,2,170.87,0.10,Store,duplicate row
+O00870,01/06/2025,C0117,P028,1,26.54,0,Online,duplicate row
+O03830,2026-08-15,C0214,P924,1,10.59,0,Online,unknown product
+O01449,2025-09-17,C0021,P048,5,15.30,0,Store,duplicate row
+O03870,2026-08-20,C0226,P027,-5,29.03,0,Online,negative or zero quantity
+O01600,2025-10-11,C0214,P043,2,76.37,0,Store,duplicate row
+O03897,2026-08-23,C0376,P991,5,76.95,0.15,Phone,unknown product
+O03901,23/08/2026,C0032,P025,,121.77,0,Phone,missing quantity
+O03902,2026-08-23,C0151,P026,1,,0.15,Online,bad or missing price
+O03541,2026-07-02,C0044,P053,1,"16,70",0,Store,duplicate row
+O03906,2026-08-24,,P041,10,212.81,0,Online,missing customer
+O03915,25/08/2026,C0255,P040,5,210.49,0,Online,duplicate row
+O03915,25/08/2026,C0255,P024,1,30.38,0.05,Online,duplicate row
+O03019,23/04/2026,C0012,P046,2,16.65,0,Store,duplicate row
+O03916,25/08/2026,C0299,P042,1,"53,07",0,Store,duplicate row
+O03930,2026-08-27,C0266,P052,2,15.82,0,Store,duplicate row
+O03935,2026-08-28,C0126,P048,,15.91,0.05,Online,missing quantity
+O03947,30/08/2026,C0386,P041,3,,0.05,Phone,bad or missing price
+O03947,30/08/2026,C0386,P036,3,188.93,0.10,Phone,duplicate row
+O03263,2026-05-27,C0026,P024,1,30.38,0,Online,duplicate row
+O03981,2026-09-03,C0202,P039,2,180.18,0, STORE ,duplicate row
+O00466,2025-03-27,C0153,P012,1,31.48,0,Online,duplicate row
+O03993,2026-09-04,C0380,P042,2,53.07,0,Phone,duplicate row
+O03997,2026-09-05,C0241,P020,,12.12,0,Store,missing quantity
+O04013,2026-09-07,C0285,P032,10,258.20,0,Store,duplicate row
+O04022,09/09/2026,C0385,P916,1,"EUR 33,96",0,Online,unknown product
+O00525,2025-04-05,C0064,P054,3,32.50,0,Online,duplicate row
+O02140,2025-12-24,C0048,  P025,-10,,0,Online,duplicate row
+O04033,10/09/2026,,P013,5,6.19,0,Online,missing customer
+O03789,08-Aug-2026,C0266,P026,1,"EUR 54,65",0.05,online,duplicate row
+O04041,2026-09-11,C0041,P929,2,42.47,0.05,Store,unknown product
+O00964,16/06/2025,C0275,P048,2,15.30,0,Online,duplicate row
+O04053,2026-09-13,C0289,P049,2,28.39,0,Online,duplicate row
+O04065,2026-09-14,C0342,P962,5,212.81,0,Online,unknown product
+O04092,2026-09-17,,P028,2,27.60,0.10,Store,missing customer
+O04099,19/09/2026,C0257,P928,1,6.19,0,Online,unknown product
+O04103,2026-09-20,C0207,P028,2,27.60,0.05,  Online,duplicate row
+O04105,20/09/2026,C0124,P024,-1,30.38,0,Online,negative or zero quantity
+O02786,2026-03-20,C0244,P026,3,54.65,0,Store,duplicate row
+O04109,2026-09-21,C0075,P036,-3,188.93,0,Phone,negative or zero quantity
+O04126,2026-09-23,C0020,P030,-1,76.95,0,Online  ,negative or zero quantity
+O03788,2026-08-08,C0470,P057,5,€13.07,0,Online,duplicate row
+O04130,2026-09-23,C0004,P012,10,32.73,0,Store,duplicate row
+O04136,2026-09-23,C0431,P027,3,29.03,0,Store,duplicate row
+O03483,2026-06-26,C0365,P047,1,8.11,0,Store,duplicate row
+O04148,26/09/2026,C0408,P057,-1,13.07,0,Online,negative or zero quantity
+O04150,2026-09-26,C0425,P016,1,68.79,0.15,Store,duplicate row
+O04155,26/09/2026,C0163,P010,1,5.81,0,Store,duplicate row
+O04168,2026-09-28,C0431,P021,10,106.95,0.05,Store,duplicate row
+O04169,2026-09-28,C0168,P950,2,"EUR 100,30",0,Store,unknown product
+O04170,2026-09-29,C0011,P039,1,180.18,0.05,Online,duplicate row
+O04182,2026-10-01,C0058,P040,1,210.49,0.15,Online,duplicate row
+O04183,01/10/2026,C0340,P055,,24.19,0, ONLINE ,missing quantity
+O04191,02/10/2026,,P037,1,211.19,0,Phone,missing customer
+O04196,02/10/2026,,P054,1,33.80,0,Online,missing customer
+O04197,03-Oct-2026,,P021,2,"EUR 106,95",0,Store,missing customer
+O04198,2026-10-03,C0136,P008,3,,0,Online,bad or missing price
+O04199,03/10/2026,C0285,P048,2,,0,Store,bad or missing price
+O00788,17/05/2025,C0182,P017,1,"29,02 €",0.05,Online,duplicate row
+O04228,2026-10-07,C0412,P047,5,8.11,0.05,Online,duplicate row
+O00958,15/06/2025,C0094,P024,1,"29,21",0,Store,duplicate row
+O00669,2025-04-30,C0241,P027,5,27.91,0.10,Store,duplicate row
+O04237,2026-10-08,C0197,P035,,109.99,0.10,Online,missing quantity
+O02111,2025-12-18,C0282,P025,3,117.09,0,Online,duplicate row
+O04248,2026-10-10,C0245,P018,1,75.99,0.10,Phone,duplicate row
+O03133,2026-05-10,C0386,P039,3,180.18,0,Online,duplicate row
+O04253,10-Oct-2026,C0290,P050,1,18.73,0.10,Store,duplicate row
+O00170,2025-02-04,C0110,P053,2,16.06,0, ONLINE ,duplicate row
+O04265,2026-10-12,C0047,P041,5,,0,Store,bad or missing price
+O04267,2026-10-13,C0307,P974,1,10.59,0,Phone,unknown product
+O04274,2026-10-13,C0375,P051,2,22.59,0,Online,duplicate row
+O04288,2026-10-15,C0291,P002,,€5.70,0.15,Online,missing quantity
+O04290,2026-10-15,,P043,3,79.42,0.15,Online,missing customer
+O04294,16/10/2026,C0125,P037,10,,0.10,Phone,bad or missing price
+O04299,2026-10-17,C0173,P953,1,"15,91 €",0,Store,unknown product
+O02757,2026-03-17,C0168,P051,1,22.59,0,Store,duplicate row
+O04309,18/10/2026,C0478,P051,1,,0,Online,bad or missing price
+O04352,2026-10-24,C0151,P042,,53.07,0,Online,missing quantity
+O04356,2026-10-25,C0313, P032 ,1,258.20,0,Store,duplicate row
+O04374,2026-10-28,C0398,P009,,27.27,0.15,Online,missing quantity
+O04388,29/10/2026,C0017,P955,1,16.70,0.10,Online,unknown product
+O04391,30-Oct-2026,C0174,P952,1,18.17,0,Phone,unknown product
+O04392,2026-10-30,C0334,P059,,10.59,0,Store,missing quantity
+O03185,17/05/2026,C0038,P053,10,"16,70 €",0,Online,duplicate row
+O04405,01/11/2026,C0202,P932,1,24.59,0,Store,unknown product
+O03607,10-Jul-2026,C0221,P044,1,118.95,0,Phone,duplicate row
+O04424,2026-11-03,C0142,P035,2,109.99,0,Online,duplicate row
+O04426,04/11/2026,C0247,P035,5,,,  Phone,bad or missing price
+O04429,2026-11-04,C0419,P040,2,210.49,0,  Online,duplicate row
+O04431,2026-11-04,C0158,P053,,€16.70,0,Store,missing quantity
+O04442,06/11/2026,C0213,P052,2,"15,82",0,online,duplicate row
+O04454,07/11/2026,C0227,P004,-1,15.68,0.10,Online,duplicate row
+O04463,08/11/2026,C0415,P059,,"10,59 €",0,Store,missing quantity
+O04464,08-Nov-2026,C0408,P988,1,210.49,0,Online,unknown product
+O04473,09/11/2026,C0284,P017,2,30.18,0.05,Online,duplicate row
+O01220,09/08/2025,C0004,P046,5,16.01,0,Online,duplicate row
+O04409,01-Nov-2026,C0183,P031,3,173.30,0,ONLINE,duplicate row
+O04483,2026-11-10,C0108,P052,1,15.82,0,Store,duplicate row
+O04498,12-Nov-2026,C0187,P051,1,22.59,0,store,duplicate row
+O04102,20-Sep-2026,C0097,P043,2,79.42,0,Online,duplicate row
+O04505,2026-11-13,,P024,2,30.38,0,Store  ,missing customer
+O04510,2026-11-13,C0499,P042,-1,53.07,0,Online  ,negative or zero quantity
+O04520,2026-11-14,,P002,1,"5,70",0,Online,missing customer
+O04520,2026-11-14,C0273,P994,1,14.49,0.10,Online,unknown product
+O04528,2026-11-15,C0206,P005,2,42.47,0,Store,duplicate row
+O04530,16/11/2026,C0374,P015,2,,0,Phone,bad or missing price
+O04555,19/11/2026,C0315,P011,3,17.58,0.05,Online,duplicate row
+O04557,19/11/2026,C0488,P028,10,27.60,0, ONLINE ,duplicate row
+O03414,2026-06-17,C0439,P006,1,34.79,0.15,Online,duplicate row
+O01390,2025-09-08,C0117,P029,2,"96,44 €",0,Phone,duplicate row
+O00839,27/05/2025,C0299,P046,3,16.01,0, PHONE ,duplicate row
+O02743,15/03/2026,C0142,P038,1,170.87,0,Online,duplicate row
+O04183,01/10/2026,C0340,P055,,24.19,0, ONLINE ,duplicate row
+O04582,2026-11-21,C0423,P060,10,22.38,0,Phone,duplicate row
+O04583,22/11/2026,C0208,P047,,,0.10,Online,missing quantity
+O04597,2026-11-23,C0037,P038,-1,170.87,0, ONLINE ,negative or zero quantity
+O00898,2025-06-06,C0354,P020,1,"EUR 11,65",0.10,Store,duplicate row
+O04613,24/11/2026,C0003,P041,2,212.81,0.05,Online,duplicate row
+O04617,2026-11-25,C0398,P038,5,170.87,0,Store,duplicate row
+O04620,2026-11-25,C0164,P014,-1,14.49,0,Online,negative or zero quantity
+O04059,14/09/2026,C0361,P023,1,53.07,0.10,Online,duplicate row
+O04633,2026-11-26,C0406,P021,,106.95,0,Online,missing quantity
+O02264,09/01/2026,C0097,P056,1,24.59,0,Online,duplicate row
+O04649,2026-11-28,C0126,P001  ,-1,40.67,0,Store,negative or zero quantity
+O00898,06/06/2025,C0354,P053,1,"EUR 16,06",0,  Store,duplicate row
+O04652,2026-11-28,C0166,P040,-2,210.49,0,Online,negative or zero quantity
+O04661,2026-11-29,C0165,P026,1,54.65,0,Online,duplicate row
+O04663,2026-11-29,C0413,P058,2,,0,Online,bad or missing price
+O04673,30-Nov-2026,C0447,P033,2,195.87,0,Store,duplicate row
+O04674,30/11/2026,C0109,P053,3,16.70,0,Online,duplicate row
+O04674,30/11/2026,C0109,P012,10,,0,Online,bad or missing price
+O04677,30/11/2026,C0258,P024,2,30.38,0,Store,duplicate row
+O02973,16/04/2026,C0231,P030,10,76.95,0.10,Online,duplicate row
+O04708,2026-12-03,C0484,P042,1,53.07,0.10,Store,duplicate row
+O04711,04-Dec-2026,C0251,P054,,33.80,0.05,Phone,missing quantity
+O03356,2026-06-09,C0404,P024,1,"EUR 30,38",0.10,Online,duplicate row
+O04728,2026-12-06,C0349,P025,2,121.77,0,Store,duplicate row
+O01727,2025-11-02,C0067,P004,1,15.08,0.05,Online,duplicate row
+O03801,10/08/2026,C0335,P033,1,"EUR 195,87",0,Online,duplicate row
+O04732,06-Dec-2026,C0327,P046,-2,16.65,0,Phone,negative or zero quantity
+O04745,07/12/2026,C0367,P055,1,,0,Online,bad or missing price
+O04766,10/12/2026,C0279,P951,2,"234,97 €",0,Online,unknown product
+O04767,2026-12-10,,P034,2,234.97,0,Online,missing customer
+O04775,2026-12-11,,P024,3,30.38,0,Online,missing customer
+O04795,2026-12-13,C0177,P050,3,,0.15, ONLINE ,bad or missing price
+O04798,13/12/2026,C0219,P033,1,195.87,0,Store,duplicate row
+O04809,2026-12-14,,P046,2,16.65,0,Phone,missing customer
+O00322,2025-03-02,C0221,P020,1,"EUR 11,65",0.05,Online,duplicate row
+O04817,14/12/2026,C0416,P012,-1,32.73,0.10,Online,negative or zero quantity
+O04829,2026-12-15,C0132,P047,5,"EUR 8,11",0.05,Online,duplicate row
+O01606,11/10/2025,C0271,P048,1,"15,30 €",0,Online,duplicate row
+O04841,17-Dec-2026,C0429,P009,3,27.27,0,Online,duplicate row
+O04852,2026-12-18,C0354,P005,,42.47,0,Online  ,missing quantity
+O04871,20/12/2026,C0376,P019,3,78.24,0.05,Online,duplicate row
+O04874,2026-12-20,C0187,P977,1,54.65,0,Online,unknown product
+O02638,2026-02-28,C0186,P022,1,75.13,0,Online,duplicate row
+O04877,20/12/2026,C0311,P033,-1,"195,87 €",0.15,Store,negative or zero quantity
+O04880,20/12/2026,C0029,P005,,"EUR 42,47",0,Store,missing quantity
+O04889,21/12/2026,C0383,P911,1,234.97,0,Online,unknown product
+O04895,22/12/2026,C0421,P017,1,30.18,0,Online,duplicate row
+O04900,2026-12-22,,P004,1,15.68,0,Store,missing customer
+O04846,2026-12-17,C0121,P054,2,33.80,0.05,Online,duplicate row
+O04925,2026-12-25,C0010,P020,,"12,12",0,Online,missing quantity
+O04943,2026-12-26,C0310,P015,2,33.96,0.10,  Store,duplicate row
+O01047,2025-07-01,C0432,P050,2,18.01,0,Online,duplicate row
+O03476,2026-06-25,C0417,P017,-1,30.18,0,Online,duplicate row
+O04973,2026-12-29,C0158,P953,1,53.07,0.10,Online,duplicate row
+O04976,2026-12-29,C0150,P014,1,"14,49 €",0,Online,duplicate row
