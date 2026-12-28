@@ -1,0 +1,92 @@
+table Sales
+
+	measure 'Revenue' = SUMX(Sales, Sales[quantity] * Sales[unit_price] * (1 - Sales[discount]))
+		formatString: €#,0
+
+	measure 'Cost' = SUMX(Sales, Sales[quantity] * RELATED(Products[unit_cost]))
+		formatString: €#,0
+
+	measure 'Gross margin' = [Revenue] - [Cost]
+		formatString: €#,0
+
+	measure 'Gross margin %' = DIVIDE([Gross margin], [Revenue])
+		formatString: 0.0%
+
+	measure 'Orders' = DISTINCTCOUNT(Sales[order_id])
+		formatString: #,0
+
+	measure 'Average order value' = DIVIDE([Revenue], [Orders])
+		formatString: €#,0.00
+
+	measure 'Revenue previous year' = CALCULATE([Revenue], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: €#,0
+
+	measure 'Revenue YoY %' =
+			VAR LatestYear = MAX('Date'[Year])
+			VAR ThisYear = CALCULATE([Revenue], 'Date'[Year] = LatestYear)
+			VAR YearBefore = CALCULATE([Revenue previous year], 'Date'[Year] = LatestYear)
+			RETURN DIVIDE(ThisYear - YearBefore, YearBefore)
+		formatString: +0.0%;-0.0%;0.0%
+
+	measure 'Clean rows' = COUNTROWS(Sales)
+		formatString: #,0
+
+	measure 'Rejected rows' = CALCULATE(SUM(Quality[row_count]), Quality[outcome] = "Rejected")
+		formatString: #,0
+
+	measure 'Raw rows' = [Clean rows] + [Rejected rows]
+		formatString: #,0
+
+	measure 'Rows affected' = SUM(Quality[row_count])
+		formatString: #,0
+
+	column order_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_date
+		dataType: dateTime
+		summarizeBy: none
+		formatString: yyyy-mm-dd
+		sourceColumn: order_date
+
+	column customer_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column unit_price
+		dataType: double
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column discount
+		dataType: double
+		summarizeBy: none
+		sourceColumn: discount
+
+	column channel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: channel
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "orders.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"order_id", type text}, {"order_date", type date}, {"customer_id", type text}, {"product_id", type text}, {"quantity", Int64.Type}, {"unit_price", type number}, {"discount", type number}, {"channel", type text}}, "en-US")
+				in
+				    Typed

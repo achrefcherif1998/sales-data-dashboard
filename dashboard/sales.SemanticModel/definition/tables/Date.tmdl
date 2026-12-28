@@ -1,0 +1,37 @@
+table Date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		summarizeBy: none
+		isKey
+		formatString: yyyy-mm-dd
+		sourceColumn: [Date]
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		formatString: 0
+		sourceColumn: [Year]
+
+	column 'Month number'
+		dataType: int64
+		summarizeBy: none
+		formatString: 0
+		sourceColumn: [Month number]
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sortByColumn: 'Month number'
+		sourceColumn: [Month]
+
+	partition Date = calculated
+		mode: import
+		source =
+				ADDCOLUMNS(
+				    CALENDAR(DATE(YEAR(MIN(Sales[order_date])), 1, 1), DATE(YEAR(MAX(Sales[order_date])), 12, 31)),
+				    "Year", YEAR([Date]),
+				    "Month number", MONTH([Date]),
+				    "Month", FORMAT([Date], "MMM", "en-US")
+				)

@@ -1,0 +1,20 @@
+table_name,outcome,rule,row_count
+Order lines,Kept,rows with at least one fix,5684
+Order lines,Fixed,product_id trimmed or upper-cased,225
+Order lines,Fixed,date converted to YYYY-MM-DD,3921
+Order lines,Fixed,price text converted to a number,1959
+Order lines,Fixed,missing discount filled with 0,195
+Order lines,Fixed,missing channel filled with Unknown,100
+Order lines,Fixed,channel trimmed or re-cased,778
+Order lines,Rejected,duplicate row,201
+Order lines,Rejected,negative or zero quantity,97
+Order lines,Rejected,unknown product,80
+Order lines,Rejected,missing customer,49
+Order lines,Rejected,missing quantity,49
+Order lines,Rejected,bad or missing price,47
+Customers,Fixed,name trimmed or re-cased,50
+Customers,Fixed,city trimmed or re-cased,50
+Customers,Fixed,missing city filled with Unknown,15
+Customers,Fixed,country trimmed or re-cased,50
+Products,Fixed,name trimmed or re-cased,9
+Products,Fixed,category trimmed or re-cased,9

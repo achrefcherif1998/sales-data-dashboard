@@ -93,6 +93,10 @@ class OutputTests(unittest.TestCase):
         self.assertTrue(orders.sort_values("order_id")["order_date"].is_monotonic_increasing)
         self.assertTrue((orders.groupby(["product_id", orders["order_date"].dt.year])["unit_price"].nunique() == 1).all())
 
+    def test_quality_counts_match_rejected_rows(self):
+        counts = pd.read_csv(self.out / "quality_counts.csv")
+        self.assertEqual(counts.loc[counts["outcome"] == "Rejected", "row_count"].sum(), len(self.rejected))
+
     def test_committed_files_are_current(self):
         for path in self.out.iterdir():
             self.assertEqual(path.read_bytes(), (ROOT / "data" / "clean" / path.name).read_bytes(), path.name)

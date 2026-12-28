@@ -117,6 +117,16 @@ def clean_lookup(raw, id_column, text_columns):
     return table, {label: count for label, count in counts.items() if count}
 
 
+def quality_counts(clean, rejected, fixes, lookup_counts):
+    """The report's numbers as one table, for the dashboard's data quality page."""
+    fixed_rows = int(pd.DataFrame(fixes).any(axis=1).sum())
+    records = [("Order lines", "Kept", "rows with at least one fix", fixed_rows)]
+    records += [("Order lines", "Fixed", label, int(mask.sum())) for label, mask in fixes.items()]
+    records += [("Order lines", "Rejected", reason, count) for reason, count in rejected["reason"].value_counts().items()]
+    records += [(name, "Fixed", label, count) for name, counts in lookup_counts.items() for label, count in counts.items()]
+    return pd.DataFrame(records, columns=["table_name", "outcome", "rule", "row_count"])
+
+
 def write_report(path, rows_in, clean, rejected, fixes, lookup_counts):
     fixed_rows = int(pd.DataFrame(fixes).any(axis=1).sum())
     lines = ["# Data quality report", "",
@@ -170,8 +180,9 @@ def main(raw_dir=DATA / "raw", clean_dir=DATA / "clean"):
     customers.to_csv(clean_dir / "customers.csv", index=False)
     products.to_csv(clean_dir / "products.csv", index=False)
     rejected.to_csv(clean_dir / "rejected_rows.csv", index=False)
-    write_report(clean_dir / "quality_report.md", len(raw), clean, rejected, fixes,
-                 {"Customers": customer_counts, "Products": product_counts})
+    lookups = {"Customers": customer_counts, "Products": product_counts}
+    quality_counts(clean, rejected, fixes, lookups).to_csv(clean_dir / "quality_counts.csv", index=False)
+    write_report(clean_dir / "quality_report.md", len(raw), clean, rejected, fixes, lookups)
     print(f"Rows in: {len(raw)}, clean: {len(clean)}, rejected: {len(rejected)}")
 
 

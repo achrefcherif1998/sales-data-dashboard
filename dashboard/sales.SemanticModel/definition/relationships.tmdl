@@ -1,0 +1,11 @@
+relationship sales_products
+	fromColumn: Sales.product_id
+	toColumn: Products.product_id
+
+relationship sales_customers
+	fromColumn: Sales.customer_id
+	toColumn: Customers.customer_id
+
+relationship sales_date
+	fromColumn: Sales.order_date
+	toColumn: Date.Date
