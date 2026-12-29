@@ -1,1 +1,2 @@
 *.csv -text
+data/clean/quality_report.md -text
