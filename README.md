@@ -51,10 +51,9 @@ python tests/test_generate_data.py
 python -m unittest discover -s tests -p "test_clean.py"
 ```
 
-Open `dashboard/sales.pbix` to see the report. It contains the data, so no setup is needed.
-
-To refresh it, or to use the text version `dashboard/sales.pbip`: in Transform data > Edit parameters,
-set `DataFolder` to your `data\clean\` folder (with the final `\`), then Refresh.
+Open `dashboard/sales.pbip` and click Refresh. The report reads from
+`C:\sales-data-dashboard\data\clean\`, so clone the project to `C:\sales-data-dashboard`, or change
+`DataFolder` in Transform data > Edit parameters (keep the final `\`) before refreshing.
 
 With the report open, `python tests/check_totals.py` compares the dashboard's totals with pandas
 (needs the Microsoft Store version of Power BI Desktop).

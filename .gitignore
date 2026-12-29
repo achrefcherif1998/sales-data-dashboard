@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 **/.pbi/
 malt.md
+# A .pbix stores the Windows user folder path inside its data model.
+*.pbix
